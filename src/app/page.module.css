@@ -1,141 +1,451 @@
 .page {
-  --background: #fafafa;
-  --foreground: #fff;
-
-  --text-primary: #000;
-  --text-secondary: #666;
-
-  --button-primary-hover: #383838;
-  --button-secondary-hover: #f2f2f2;
-  --button-secondary-border: #ebebeb;
-
-  display: flex;
   min-height: 100vh;
+  background: #0a0a0a;
+  color: #ffffff;
+}
+
+/* Hero Section */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  padding: 6rem 4rem;
+  max-width: 1400px;
+  margin: 0 auto;
   align-items: center;
-  justify-content: center;
-  font-family: var(--font-geist-sans);
-  background-color: var(--background);
+  min-height: 90vh;
 }
 
-.main {
-  display: flex;
-  min-height: 100vh;
-  width: 100%;
-  max-width: 800px;
-  flex-direction: column;
-  align-items: flex-start;
-  justify-content: space-between;
-  background-color: var(--foreground);
-  padding: 120px 60px;
-}
-
-.intro {
+.heroContent {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  text-align: left;
-  gap: 24px;
+  gap: 2rem;
 }
 
-.intro h1 {
-  max-width: 320px;
-  font-size: 40px;
-  font-weight: 600;
-  line-height: 48px;
-  letter-spacing: -2.4px;
-  text-wrap: balance;
-  color: var(--text-primary);
+.heroTitle {
+  font-size: 4.5rem;
+  font-weight: 300;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  background: linear-gradient(135deg, #ffffff 0%, #a0a0a0 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
 }
 
-.intro p {
-  max-width: 440px;
-  font-size: 18px;
-  line-height: 32px;
-  text-wrap: balance;
-  color: var(--text-secondary);
+.heroDescription {
+  font-size: 1.15rem;
+  line-height: 1.7;
+  color: #b0b0b0;
+  max-width: 600px;
 }
 
-.intro a {
-  font-weight: 500;
-  color: var(--text-primary);
-}
-
-.ctas {
+.heroButtons {
   display: flex;
-  flex-direction: row;
-  width: 100%;
-  max-width: 440px;
-  gap: 16px;
-  font-size: 14px;
+  gap: 1.5rem;
+  margin-top: 1rem;
 }
 
-.ctas a {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  height: 40px;
-  padding: 0 16px;
-  border-radius: 128px;
-  border: 1px solid transparent;
-  transition: 0.2s;
+.primaryButton {
+  background: #a3e635;
+  color: #000000;
+  padding: 1rem 2.5rem;
+  border-radius: 50px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  border: none;
   cursor: pointer;
-  width: fit-content;
-  font-weight: 500;
+  transition: all 0.3s ease;
 }
 
-a.primary {
-  background: var(--text-primary);
-  color: var(--background);
-  gap: 8px;
+.primaryButton:hover {
+  background: #84cc16;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(163, 230, 53, 0.3);
 }
 
-a.secondary {
-  border-color: var(--button-secondary-border);
+.secondaryButton {
+  background: transparent;
+  color: #a3e635;
+  padding: 1rem 2.5rem;
+  border-radius: 50px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  border: 2px solid #a3e635;
+  cursor: pointer;
+  transition: all 0.3s ease;
 }
 
-/* Enable hover only on non-touch devices */
-@media (hover: hover) and (pointer: fine) {
-  a.primary:hover {
-    background: var(--button-primary-hover);
-    border-color: transparent;
+.secondaryButton:hover {
+  background: rgba(163, 230, 53, 0.1);
+  transform: translateY(-2px);
+}
+
+.stakeCard {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: rgba(163, 230, 53, 0.1);
+  border: 1px solid rgba(163, 230, 53, 0.3);
+  border-radius: 20px;
+  padding: 1.5rem 2rem;
+  margin-top: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  max-width: 600px;
+}
+
+.stakeCard:hover {
+  background: rgba(163, 230, 53, 0.15);
+  transform: translateX(5px);
+}
+
+.stakeIcon {
+  font-size: 2rem;
+  flex-shrink: 0;
+}
+
+.stakeText {
+  font-size: 1rem;
+  color: #a3e635;
+  font-weight: 600;
+}
+
+.arrow {
+  font-size: 1.2rem;
+  margin-left: 0.5rem;
+}
+
+.heroMedia {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.heroVideo {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 30px;
+  box-shadow: 0 20px 60px rgba(163, 230, 53, 0.2);
+  border: 2px solid rgba(163, 230, 53, 0.3);
+}
+
+/* NFT Section */
+.nftSection {
+  padding: 6rem 4rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.nftHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 3rem;
+}
+
+.nftTitle {
+  font-size: 3rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: -0.02em;
+}
+
+.marketplaceButton {
+  background: #a3e635;
+  color: #000000;
+  padding: 0.8rem 2rem;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.marketplaceButton:hover {
+  background: #84cc16;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(163, 230, 53, 0.3);
+}
+
+/* NFT Preview Grid */
+.nftPreview {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-bottom: 4rem;
+}
+
+.nftCard {
+  background: #1a1a1a;
+  border-radius: 20px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.nftCard:hover {
+  transform: translateY(-10px);
+  border-color: #a3e635;
+  box-shadow: 0 20px 40px rgba(163, 230, 53, 0.2);
+}
+
+.nftImage {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.nftInfo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem;
+}
+
+.nftName {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.viewButton {
+  background: transparent;
+  border: 2px solid #a3e635;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 1.2rem;
+}
+
+.viewButton:hover {
+  background: #a3e635;
+  transform: rotate(360deg);
+}
+
+/* Slider */
+.sliderContainer {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 2rem;
+  margin-top: 4rem;
+}
+
+.slider {
+  flex: 1;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #1a1a1a;
+  padding: 2rem 0;
+}
+
+.sliderTrack {
+  display: flex;
+  gap: 2rem;
+  padding: 0 2rem;
+  will-change: transform;
+}
+
+.slideItem {
+  flex-shrink: 0;
+  width: 280px;
+}
+
+.slideImage {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 20px;
+  border: 3px solid #a3e635;
+  box-shadow: 0 20px 40px rgba(163, 230, 53, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.slideItem:hover .slideImage {
+  transform: scale(1.05);
+}
+
+.sliderButton {
+  background: #a3e635;
+  color: #000000;
+  border: none;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  font-size: 2rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+.sliderButton:hover {
+  background: #84cc16;
+  transform: scale(1.1);
+  box-shadow: 0 10px 30px rgba(163, 230, 53, 0.4);
+}
+
+
+/* Contract Section */
+.contractSection {
+  padding: 6rem 4rem;
+  max-width: 1400px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.contractTitle {
+  font-size: 3rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: -0.02em;
+  margin-bottom: 1.5rem;
+}
+
+.contractSubtitle {
+  font-size: 1.1rem;
+  color: #b0b0b0;
+  margin-bottom: 3rem;
+}
+
+.highlight {
+  color: #a3e635;
+  font-weight: 700;
+}
+
+.contractBox {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #1a1a1a;
+  border: 2px solid rgba(163, 230, 53, 0.3);
+  border-radius: 20px;
+  padding: 2rem 3rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.contractAddress {
+  font-size: 1.2rem;
+  color: #ffffff;
+  font-family: 'Courier New', monospace;
+  letter-spacing: 0.05em;
+}
+
+.copyButton {
+  background: #a3e635;
+  color: #000000;
+  padding: 0.8rem 2rem;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.copyButton:hover {
+  background: #84cc16;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(163, 230, 53, 0.3);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 4rem 2rem;
   }
 
-  a.secondary:hover {
-    background: var(--button-secondary-hover);
-    border-color: transparent;
+  .heroTitle {
+    font-size: 3.5rem;
+  }
+
+  .heroMedia {
+    order: -1;
+  }
+
+  .nftSection {
+    padding: 4rem 2rem;
+  }
+
+  .nftTitle {
+    font-size: 2.5rem;
+  }
+
+  .contractSection {
+    padding: 4rem 2rem;
+  }
+
+  .contractTitle {
+    font-size: 2.5rem;
+  }
+
+  .contractBox {
+    flex-direction: column;
+    gap: 2rem;
+    padding: 2rem;
+  }
+
+  .contractAddress {
+    word-break: break-all;
+    text-align: center;
   }
 }
 
-@media (max-width: 600px) {
-  .main {
-    padding: 48px 24px;
+@media (max-width: 768px) {
+  .heroTitle {
+    font-size: 2.5rem;
   }
 
-  .intro {
-    gap: 16px;
+  .heroDescription {
+    font-size: 1rem;
   }
 
-  .intro h1 {
-    font-size: 32px;
-    line-height: 40px;
-    letter-spacing: -1.92px;
-  }
-}
-
-@media (prefers-color-scheme: dark) {
-  .logo {
-    filter: invert();
+  .heroButtons {
+    flex-direction: column;
+    gap: 1rem;
   }
 
-  .page {
-    --background: #000;
-    --foreground: #000;
+  .primaryButton,
+  .secondaryButton {
+    width: 100%;
+    text-align: center;
+  }
 
-    --text-primary: #ededed;
-    --text-secondary: #999;
+  .nftPreview {
+    grid-template-columns: 1fr;
+  }
 
-    --button-primary-hover: #ccc;
-    --button-secondary-hover: #1a1a1a;
-    --button-secondary-border: #1a1a1a;
+  .nftHeader {
+    flex-direction: column;
+    gap: 1.5rem;
+    align-items: flex-start;
+  }
+
+  .marketplaceButton {
+    width: 100%;
+  }
+
+  .sliderContainer {
+    flex-direction: column;
+  }
+
+  .sliderButton {
+    display: none;
+  }
+
+  .slideImage {
+    max-width: 100%;
   }
 }
